@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Wallace Santos | Senior Telecom Analyst</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+
+        /* Estilos específicos para impressão */
+        @media print {
+            body {
+                background-color: white;
+                -webkit-print-color-adjust: exact;
+            }
+            .no-print {
+                display: none !important;
+            }
+            .page-break {
+                page-break-before: always;
+            }
+            .shadow-xl {
+                box-shadow: none !important;
+            }
+            .container {
+                max-width: 100% !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+        }
+
+        .skill-bar {
+            transition: width 1s ease-in-out;
+        }
+    </style>
+</head>
+<body class="antialiased min-h-screen py-10 print:py-0">
+
+    <!-- Botão Flutuante de Download (Não aparece na impressão) -->
+    <div class="fixed bottom-6 right-6 no-print z-50">
+        <button onclick="window.print()" class="bg-blue-700 hover:bg-blue-800 text-white font-bold py-3 px-6 rounded-full shadow-lg flex items-center gap-2 transition-all transform hover:scale-105">
+            <i class="fas fa-file-pdf"></i> Salvar como PDF
+        </button>
+    </div>
+
+    <!-- Container Principal (Folha A4 aproximada em Desktop) -->
+    <div class="container mx-auto max-w-5xl bg-white shadow-xl rounded-xl overflow-hidden print:rounded-none">
+        
+        <!-- Header / Capa -->
+        <header class="bg-slate-900 text-white p-8 md:p-12 relative overflow-hidden">
+            <!-- Elemento decorativo de fundo -->
+            <div class="absolute top-0 right-0 -mt-10 -mr-10 w-64 h-64 bg-blue-600 rounded-full opacity-20 blur-3xl"></div>
+            
+            <div class="relative z-10 flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-extrabold tracking-tight mb-2">WALLACE SANTOS</h1>
+                    <h2 class="text-xl md:text-2xl text-blue-400 font-semibold tracking-wide uppercase">Senior Telecom Analyst</h2>
+                    <p class="mt-2 text-slate-300 max-w-2xl text-sm md:text-base">
+                        <i class="fas fa-layer-group mr-2"></i> Full Stack Approach: Microwave • IP Networks • Linux Automation • L3 Support
+                    </p>
+                </div>
+                
+                <div class="text-sm space-y-2 md:text-right">
+                    <div class="flex items-center md:justify-end gap-3 hover:text-blue-300 transition-colors">
+                        <i class="fas fa-map-marker-alt text-blue-500 w-5 text-center"></i>
+                        <span>Bela Vista - São Paulo, Brasil</span>
+                    </div>
+                    <div class="flex items-center md:justify-end gap-3 hover:text-blue-300 transition-colors">
+                        <i class="fas fa-envelope text-blue-500 w-5 text-center"></i>
+                        <a href="mailto:wallacesantos@outlook.com.br">wallacesantos@outlook.com.br</a>
+                    </div>
+                    <div class="flex items-center md:justify-end gap-3 hover:text-blue-300 transition-colors">
+                        <i class="fab fa-linkedin text-blue-500 w-5 text-center"></i>
+                        <a href="https://linkedin.com/in/wallacesants" target="_blank">linkedin.com/in/wallacesants</a>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Corpo do Currículo -->
+        <div class="flex flex-col md:flex-row">
+            
+            <!-- Coluna Esquerda (Principal) -->
+            <main class="w-full md:w-2/3 p-8 md:p-12">
+                
+                <!-- Resumo -->
+                <section class="mb-10">
+                    <h3 class="text-xl font-bold text-slate-800 border-b-2 border-blue-500 pb-2 mb-4 flex items-center gap-2">
+                        <i class="fas fa-user-tie text-blue-600"></i> Resumo Profissional
+                    </h3>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Analista Sênior com mais de 25 anos de experiência em Telecomunicações, combinando profunda expertise em <strong>RF</strong> (Micro-ondas e Ondas Milimétricas) com competências avançadas em <strong>TI</strong> (Redes IP, Linux e Automação).
+                    </p>
+                    <p class="text-slate-600 leading-relaxed mt-3 text-justify">
+                        Especialista na liderança de validações críticas (FAT/ATP), diagnóstico de falhas em nível de componente e suporte de engenharia Nível 3 (L3) para grandes operadoras. Profissional com perfil híbrido, capaz de integrar o mundo físico (Hardware/RF) ao digital (Software/NMS), utilizando <strong>Python</strong> e <strong>Linux</strong> para automação e troubleshooting. Instrutor técnico certificado com histórico de alta performance em capacitação de equipes.
+                    </p>
+                </section>
+
+                <!-- Experiência -->
+                <section class="mb-8">
+                    <h3 class="text-xl font-bold text-slate-800 border-b-2 border-blue-500 pb-2 mb-6 flex items-center gap-2">
+                        <i class="fas fa-briefcase text-blue-600"></i> Experiência Profissional
+                    </h3>
+
+                    <!-- Ceragon -->
+                    <div class="mb-8 relative border-l-4 border-slate-200 pl-6 ml-2">
+                        <div class="absolute -left-[11px] top-0 w-5 h-5 bg-blue-600 rounded-full border-4 border-white"></div>
+                        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-baseline mb-2">
+                            <h4 class="text-lg font-bold text-slate-800">Analista de Telecomunicações Sênior</h4>
+                            <span class="text-sm font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full">Mai 2012 – Presente</span>
+                        </div>
+                        <h5 class="text-md font-semibold text-slate-600 mb-3">Ceragon Networks | Barueri, SP</h5>
+                        <ul class="space-y-2 text-slate-600 text-sm list-disc list-outside ml-4">
+                            <li><strong class="text-slate-800">Liderança em FAT & ATP:</strong> Planejamento e execução de Testes de Aceitação em Fábrica (FAT) e Procedimentos de Teste de Aceitação (ATP) com clientes Tier-1 (Vivo, Claro, Tim), assegurando 100% de conformidade técnica.</li>
+                            <li><strong class="text-slate-800">Customer Engineering & L3 Support:</strong> Atuação como ponto focal de Suporte Nível 3, liderando a resolução de falhas críticas e garantindo a estabilidade operacional da infraestrutura de rádio e IP.</li>
+                            <li><strong class="text-slate-800">Diagnóstico e Análise de Reparo:</strong> Realização de análises técnicas aprofundadas em equipamentos (Screening/Troubleshooting), identificando a causa raiz em laboratório para otimizar o fluxo de reparo e recuperar unidades críticas.</li>
+                            <li><strong class="text-slate-800">Gestão de Redes IP & Linux:</strong> Validação de sistemas de gerência (NMS) e configuração de elementos de rede. Atuação em ambiente <strong>Linux</strong> para suporte às plataformas de monitoramento e execução de scripts de troubleshooting (Python).</li>
+                            <li><strong class="text-slate-800">Especialista em Micro-ondas:</strong> Referência técnica (SME) para otimização de enlaces complexos em famílias IP-20 e IP-50 e Ondas Milimétricas.</li>
+                            <li><strong class="text-slate-800">Treinamento:</strong> Instrutor Certificado (CCTE) focado em resultados, entregando capacitação técnica para clientes e parceiros com métricas de aprovação de excelência (>98%).</li>
+                        </ul>
+                    </div>
+
+                    <!-- Phoenix -->
+                    <div class="mb-6 relative border-l-4 border-slate-200 pl-6 ml-2">
+                        <div class="absolute -left-[9px] top-1 w-4 h-4 bg-slate-300 rounded-full"></div>
+                        <div class="flex justify-between items-baseline mb-1">
+                            <h4 class="text-md font-bold text-slate-700">Consultor de Telecomunicações</h4>
+                            <span class="text-xs text-slate-500">Fev 2010 – Abr 2012</span>
+                        </div>
+                        <h5 class="text-sm text-slate-500 mb-2">Phoenix Telecom Solutions | São Paulo, SP</h5>
+                        <p class="text-sm text-slate-600">Consultoria especializada em projetos de telecomunicações e infraestrutura.</p>
+                    </div>
+
+                    <!-- CB&A -->
+                    <div class="mb-6 relative border-l-4 border-slate-200 pl-6 ml-2">
+                        <div class="absolute -left-[9px] top-1 w-4 h-4 bg-slate-300 rounded-full"></div>
+                        <div class="flex justify-between items-baseline mb-1">
+                            <h4 class="text-md font-bold text-slate-700">Administrador de Rede</h4>
+                            <span class="text-xs text-slate-500">Abr 2007 – Jan 2010</span>
+                        </div>
+                        <h5 class="text-sm text-slate-500 mb-2">CB&A Auditoria | São Paulo, SP</h5>
+                        <p class="text-sm text-slate-600">Gerenciamento de infraestrutura de TI, administração de servidores e auditoria de sistemas.</p>
+                    </div>
+
+                    <!-- Wiwatari -->
+                    <div class="mb-6 relative border-l-4 border-slate-200 pl-6 ml-2">
+                        <div class="absolute -left-[9px] top-1 w-4 h-4 bg-slate-300 rounded-full"></div>
+                        <div class="flex justify-between items-baseline mb-1">
+                            <h4 class="text-md font-bold text-slate-700">Proprietário / Consultor</h4>
+                            <span class="text-xs text-slate-500">Mai 2002 – Mar 2007</span>
+                        </div>
+                        <h5 class="text-sm text-slate-500 mb-2">Wiwatari ACS | Guaratinguetá, SP</h5>
+                        <p class="text-sm text-slate-600">Vendas, suporte técnico e consultoria em redes de computadores.</p>
+                    </div>
+                    
+                    <!-- Getronics & Telesp (Compactados) -->
+                    <div class="relative border-l-4 border-slate-200 pl-6 ml-2">
+                        <div class="absolute -left-[9px] top-1 w-4 h-4 bg-slate-300 rounded-full"></div>
+                        <h4 class="text-md font-bold text-slate-700">Experiências Anteriores (1997 - 2002)</h4>
+                        <ul class="text-sm text-slate-600 mt-2 space-y-1">
+                            <li><strong>Getronics:</strong> Analista de Suporte Técnico</li>
+                            <li><strong>Telesp / Telefonica:</strong> Técnico (Início da carreira em Operadora)</li>
+                        </ul>
+                    </div>
+
+                </section>
+            </main>
+
+            <!-- Coluna Direita (Lateral) -->
+            <aside class="w-full md:w-1/3 bg-slate-50 p-8 md:p-12 border-l border-slate-200">
+                
+                <!-- Competências (Core Skills) -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-microchip text-blue-600"></i> Core Skills
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase">RF & Hardware</span>
+                            <div class="flex flex-wrap gap-2 mt-1">
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">Microwave (MW)</span>
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">Millimeter-wave</span>
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">FAT / ATP</span>
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">Screening</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase">IP & Redes</span>
+                            <div class="flex flex-wrap gap-2 mt-1">
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">TCP/IP Avançado</span>
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">MPLS</span>
+                                <span class="px-2 py-1 bg-white border border-slate-200 rounded text-xs text-slate-700 font-medium">NMS Management</span>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="text-xs font-semibold text-slate-500 uppercase">Automação & OS</span>
+                            <div class="flex flex-wrap gap-2 mt-1">
+                                <span class="px-2 py-1 bg-slate-800 text-white rounded text-xs font-medium"><i class="fab fa-linux mr-1"></i> Linux Admin</span>
+                                <span class="px-2 py-1 bg-blue-600 text-white rounded text-xs font-medium"><i class="fab fa-python mr-1"></i> Python Scripting</span>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Educação -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-graduation-cap text-blue-600"></i> Formação
+                    </h3>
+                    <div class="mb-4">
+                        <h4 class="text-sm font-bold text-slate-800">Bacharelado da Computação</h4>
+                        <p class="text-xs text-slate-600">Universidade de Taubaté (UNITAU)</p>
+                        <p class="text-xs text-slate-500">1998 – 2002</p>
+                    </div>
+                    <div>
+                        <h4 class="text-sm font-bold text-slate-800">Proc. de Dados</h4>
+                        <p class="text-xs text-slate-600">Entec - Ensino e Tecnologia</p>
+                        <p class="text-xs text-slate-500">Técnico | 1995 – 1997</p>
+                    </div>
+                </section>
+
+                <!-- Certificações -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-certificate text-blue-600"></i> Certificações
+                    </h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-medal text-yellow-500 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">CCTE - Expert</h4>
+                                <p class="text-xs text-slate-600">Ceragon Certified Training Expert</p>
+                                <p class="text-[10px] text-blue-600 font-semibold mt-0.5 flex items-center gap-1">
+                                    <i class="fas fa-globe-europe"></i> Bucareste, Romênia (2018/2024)
+                                </p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-blue-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">CCTP - Professional</h4>
+                                <p class="text-xs text-slate-600">Ceragon Certified Training Professional</p>
+                                <p class="text-[10px] text-blue-600 font-semibold mt-0.5 flex items-center gap-1">
+                                    <i class="fas fa-globe-europe"></i> Bucareste, Romênia (2017)
+                                </p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-check-circle text-blue-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">CCRP - Rollout</h4>
+                                <p class="text-xs text-slate-600">Ceragon Certified Rollout Professional</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-star text-slate-400 mt-1"></i>
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Expert Training (Legacy)</h4>
+                                <p class="text-xs text-slate-600">Ceragon Advanced Technical Training</p>
+                                <p class="text-[10px] text-blue-600 font-semibold mt-0.5 flex items-center gap-1">
+                                    <i class="fas fa-globe-asia"></i> Tel-Aviv, Israel (2013)
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- Foco Atual (IA & Automação) -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-lightbulb text-blue-600"></i> Foco Atual
+                    </h3>
+                    <div class="bg-blue-50 p-3 rounded-lg border border-blue-100">
+                        <h4 class="text-sm font-bold text-blue-900">Automação de Redes com IA</h4>
+                        <p class="text-xs text-blue-700 mb-1">Self-Learning / Pesquisa Independente</p>
+                        <p class="text-xs text-slate-600 leading-snug">
+                            Desenvolvimento de competências em IA Generativa aplicada a <strong>NetDevOps</strong> para criação de scripts inteligentes e automação de troubleshooting.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Idiomas -->
+                <section class="mb-10">
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-language text-blue-600"></i> Idiomas
+                    </h3>
+                    <div class="space-y-3">
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span class="font-medium text-slate-700">Português</span>
+                                <span class="text-slate-500 text-xs">Nativo</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 100%"></div>
+                            </div>
+                        </div>
+                        <div>
+                            <div class="flex justify-between text-sm mb-1">
+                                <span class="font-medium text-slate-700">Inglês</span>
+                                <span class="text-slate-500 text-xs">Profissional Completo</span>
+                            </div>
+                            <div class="w-full bg-slate-200 rounded-full h-1.5">
+                                <div class="bg-blue-600 h-1.5 rounded-full" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Prêmios -->
+                <section>
+                    <h3 class="text-lg font-bold text-slate-800 mb-4 flex items-center gap-2">
+                        <i class="fas fa-trophy text-blue-600"></i> Destaques
+                    </h3>
+                    <div class="bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+                        <h4 class="text-sm font-bold text-yellow-800 mb-1">BEST TRAINER AWARD</h4>
+                        <p class="text-xs text-yellow-700 mb-1">Issued by Ceragon Networks</p>
+                        <p class="text-xs text-slate-600 font-medium">KPI de Qualidade: 98.8%</p>
+                    </div>
+                </section>
+
+            </aside>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="bg-slate-100 p-6 text-center text-slate-500 text-xs border-t border-slate-200">
+            <p>&copy; 2026 Wallace Santos. Full Stack Telecom Analyst.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
